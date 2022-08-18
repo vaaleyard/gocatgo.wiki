@@ -11,4 +11,7 @@ All user data is stored in AWS servers. But, if it’s a problem for you, calm d
   The server is a small EC2 instance with the API and a nginx server running.
 
 ## Encryption
-As already said, all user data is encrypted with AES algorithm, so nothing to worry about. In the future, I will let the creation of pastebins with passwords, so it will be even more secure.
+As already said, all user data is encrypted with AES algorithm, so nothing to worry about.
+
+
+**But why am I talking about encryption, etc. in the first place?** Well, in the future, I will let the creation of pastes with passwords, than no one but you should access it.
