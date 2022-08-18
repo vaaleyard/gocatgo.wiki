@@ -1,0 +1,1 @@
+GoCatGo is running in AWS Servers. The API is running in a EC2 instance and all of user pastes entries are stored in one PostgreSQL RDS database. Don't worry, everything is encrypted! See [#Privacy & Security](https://github.com/vaaleyard/gocatgo/wiki/Privacy-&-Security)
