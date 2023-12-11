@@ -4,7 +4,7 @@
   The server is located in OVHCloud, in France to be more exactly. It has the database, the app and a nginx running to host it.
 
 * Database  
-  The database is a PostgreSQL running in a separated partition, reserved only for storing all of it.
+  The database is a PostgreSQL running in a separated partition, reserved only for storing all of the data.
 
 * Security  
   No one can reach anything, all ports are blocked by default (only 80 and 443, of course), public access is denied for everyone. So, no one will be able to break into the server or anything.
